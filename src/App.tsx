@@ -5,6 +5,7 @@ import Dashboard from './pages/admin/Dashboard'
 import NovoCorte from './pages/admin/NovoCorte'
 import Funcionarias from './pages/admin/Funcionarias'
 import Relatorios from './pages/admin/Relatorios'
+import LoginFuncionaria from './pages/funcionario/Login'
 import LancarProducao from './pages/funcionario/LancarProducao'
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
         <Route path="/admin/cortes/novo" element={<NovoCorte />} />
         <Route path="/admin/funcionarias" element={<Funcionarias />} />
         <Route path="/admin/relatorios" element={<Relatorios />} />
+        <Route path="/funcionario/login" element={<LoginFuncionaria />} />
         <Route path="/funcionario/lancar" element={<LancarProducao />} />
       </Routes>
     </BrowserRouter>

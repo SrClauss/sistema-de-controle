@@ -33,13 +33,13 @@ export default function Dashboard() {
   ]
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="flex min-h-screen bg-background">
       <AdminSidebar />
       
-      <div className="md:ml-60">
+      <div className="flex-1 flex flex-col md:ml-60">
         <AdminHeader />
         
-        <main className="p-4 md:p-6 pb-20 md:pb-6">
+        <main className="flex-1 overflow-y-auto p-4 md:p-6 pb-20 md:pb-6">
           <div className="mb-6">
             <h1 className="text-3xl font-bold">Dashboard</h1>
             <p className="text-muted-foreground mt-1">Acompanhamento em tempo real da produção</p>
