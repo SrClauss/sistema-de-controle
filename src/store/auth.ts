@@ -5,14 +5,15 @@ export function useAuthStore() {
   const [user, setUser] = useKV<Usuario | null>('auth_user', null)
   const [token, setToken] = useKV<string | null>('auth_token', null)
 
-  const login = (userData: Usuario, authToken: string) => {
-    setUser(userData)
-    setToken(authToken)
+  const login = async (userData: Usuario, authToken: string) => {
+    setUser((current) => userData)
+    setToken((current) => authToken)
+    await new Promise(resolve => setTimeout(resolve, 50))
   }
 
   const logout = () => {
-    setUser(null)
-    setToken(null)
+    setUser((current) => null)
+    setToken((current) => null)
   }
 
   const isAuthenticated = !!user && !!token

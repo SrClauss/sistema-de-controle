@@ -29,18 +29,20 @@ export default function LoginAdmin() {
     e.preventDefault()
     setCarregando(true)
 
-    setTimeout(() => {
+    setTimeout(async () => {
       if (email === adminMock.email && senha === adminMock.senha) {
-        login(
+        await login(
           { id: adminMock.id, nome: adminMock.nome, cargo: adminMock.cargo },
           'mock-admin-token-12345'
         )
         toast.success('Login realizado com sucesso!')
-        navigate('/admin')
+        setTimeout(() => {
+          navigate('/admin')
+        }, 100)
       } else {
         toast.error('Email ou senha incorretos')
+        setCarregando(false)
       }
-      setCarregando(false)
     }, 800)
   }
 

@@ -8,10 +8,10 @@ import { motion } from 'framer-motion'
 import { useKV } from '@github/spark/hooks'
 
 const funcionariasMock = [
-  { id: 1, nome: 'Maria Silva', pin: '1234' },
-  { id: 2, nome: 'Ana Santos', pin: '5678' },
-  { id: 3, nome: 'Joana Oliveira', pin: '9012' },
-  { id: 4, nome: 'Carla Souza', pin: '3456' },
+  { id: 1, nome: 'Maria Silva', pin: '1111' },
+  { id: 2, nome: 'Ana Santos', pin: '1111' },
+  { id: 3, nome: 'Joana Oliveira', pin: '1111' },
+  { id: 4, nome: 'Carla Souza', pin: '1111' },
 ]
 
 type Funcionaria = typeof funcionariasMock[0]
@@ -166,7 +166,7 @@ export default function Login() {
             </div>
 
             <p className="text-xs text-center text-muted-foreground mt-6">
-              Dica: Seu PIN é o mesmo cadastrado no sistema
+              <strong>PIN para todas as funcionárias: 1111</strong>
             </p>
           </motion.div>
         )}
