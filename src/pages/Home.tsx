@@ -13,7 +13,7 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <Link to="/admin" className="group">
+          <Link to="/admin/login" className="group">
             <Card className="h-full hover:shadow-2xl transition-all hover:scale-105 border-2 hover:border-primary">
               <CardHeader>
                 <div className="flex items-center gap-4 mb-2">
@@ -34,7 +34,7 @@ export default function Home() {
             </Card>
           </Link>
 
-          <Link to="/funcionario/lancar" className="group">
+          <Link to="/funcionario/login" className="group">
             <Card className="h-full hover:shadow-2xl transition-all hover:scale-105 border-2 hover:border-accent">
               <CardHeader>
                 <div className="flex items-center gap-4 mb-2">
